@@ -61,9 +61,24 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .daynav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--surface);border-bottom:1px solid var(--line)}
 .daynav .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:10px;scrollbar-width:none}
 .daynav .wrap::-webkit-scrollbar{display:none}
-@media (min-width:700px){.daynav .wrap{flex-wrap:wrap;justify-content:center;overflow-x:visible;max-width:1000px}}
-.daynav a{flex:0 0 auto;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:13px;font-weight:500;white-space:nowrap}
-.daynav a.on{background:var(--indigo);border-color:var(--indigo);color:var(--surface)}
+@media (min-width:700px){.daynav .wrap{flex-wrap:wrap;justify-content:center;overflow-x:visible;max-width:none}}
+.daynav{position:sticky}
+.daynav a{flex:0 0 auto;display:inline-flex;align-items:center;gap:4px;text-decoration:none;color:var(--indigo);background:var(--sea-soft);
+  border:1.5px solid color-mix(in srgb,var(--indigo) 35%,transparent);border-radius:999px;padding:6px 14px;font-size:13.5px;font-weight:700;white-space:nowrap;
+  box-shadow:0 2px 0 color-mix(in srgb,var(--indigo) 25%,transparent);cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s,color .15s,border-color .15s}
+.daynav a::after{content:"›";font-size:15px;line-height:1;opacity:.6;transition:transform .15s}
+.daynav a:hover{background:var(--indigo);color:var(--surface);border-color:var(--indigo);transform:translateY(-2px);box-shadow:0 4px 10px color-mix(in srgb,var(--indigo) 35%,transparent)}
+.daynav a:hover::after{transform:translateX(2px);opacity:1}
+.daynav a:active{transform:translateY(1px) scale(.96);box-shadow:0 0 0 transparent}
+.daynav a.on{background:var(--mentai);border-color:var(--mentai);color:#fff;box-shadow:0 2px 0 color-mix(in srgb,var(--mentai) 50%,#000)}
+.navhint{font-size:11.5px;color:var(--muted);text-align:center;padding-bottom:6px;margin-top:-4px}
+.daynav.more::after{content:"›";position:absolute;right:0;top:0;height:calc(100% - 22px);width:44px;display:flex;align-items:center;justify-content:flex-end;
+  padding-right:max(8px,env(safe-area-inset-right,0px));font-size:22px;font-weight:700;color:var(--indigo);pointer-events:none;
+  background:linear-gradient(90deg,transparent,var(--surface) 60%)}
+@media (min-width:700px){.navhint{display:none}.daynav.more::after{display:none}}
+.day.flash,.sec.flash{animation:flash 1.2s ease}
+@keyframes flash{0%,40%{box-shadow:0 0 0 3px var(--mentai)}100%{box-shadow:0 0 0 0 transparent}}
+@media (prefers-reduced-motion:reduce){.daynav a,.daynav a::after{transition:none}.day.flash,.sec.flash{animation:none}}
 
 main .wrap{display:flex;flex-direction:column;gap:18px;padding-block:20px 40px}
 
@@ -147,6 +162,7 @@ footer{text-align:center;font-size:12px;color:var(--muted);padding-bottom:24px}
     <a href="#d5">D5 由布院</a><a href="#d6">D6 唐津</a><a href="#d7">D7 門司港</a><a href="#d8">D8 回程</a>
     <a href="#food">美食</a><a href="#prep">準備</a>
   </div>
+  <div class="navhint">點一下跳到那一天・左右滑動看更多</div>
 </nav>
 
 <main>
@@ -401,6 +417,11 @@ footer{text-align:center;font-size:12px;color:var(--muted);padding-bottom:24px}
     if(Math.abs(nav.scrollLeft-l)>40) nav.scrollTo({left:Math.max(0,l),behavior:'smooth'});
   }
   window.addEventListener('scroll',mark,{passive:true}); mark();
+  const navEl=document.querySelector('.daynav'), row=document.getElementById('nav');
+  const more=()=>navEl.classList.toggle('more',row.scrollLeft+row.clientWidth<row.scrollWidth-8);
+  row.addEventListener('scroll',more,{passive:true}); window.addEventListener('resize',more); more();
+  links.forEach(a=>a.addEventListener('click',()=>{const t=document.querySelector(a.getAttribute('href'));
+    if(!t)return; t.classList.remove('flash'); void t.offsetWidth; setTimeout(()=>t.classList.add('flash'),350);}));
 })();
 </script>
 
