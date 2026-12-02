@@ -92,7 +92,7 @@ main .wrap{display:flex;flex-direction:column;gap:18px;padding-block:20px 40px}
 .stays p{margin:.6rem 0 0;font-size:13px;color:var(--muted)}
 
 /* 每天卡片 */
-.day{background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;scroll-margin-top:calc(env(safe-area-inset-top,0px) + 64px)}
+.day{background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;scroll-margin-top:calc(env(safe-area-inset-top,0px) + 96px)}
 .dayhead{display:flex;gap:12px;align-items:flex-start;padding:16px 16px 12px;border-bottom:1px dashed var(--line)}
 .daynum{flex:0 0 auto;width:52px;text-align:center;border-radius:12px;background:var(--mentai-soft);color:var(--mentai);padding:6px 0}
 .daynum b{display:block;font-family:var(--mono);font-size:22px;line-height:1.1}
@@ -103,7 +103,7 @@ main .wrap{display:flex;flex-direction:column;gap:18px;padding-block:20px 40px}
 .tag{font-size:11.5px;padding:2px 8px;border-radius:6px;background:var(--sea-soft);color:var(--sea);font-weight:500}
 .tag.hot{background:var(--mentai-soft);color:var(--mentai)}
 
-ol.tl{list-style:none;margin:0;padding:12px 16px 4px}
+ol.tl{list-style:none;margin:0;padding:14px 16px 4px}
 .tl li{display:grid;grid-template-columns:50px 1fr;gap:10px;position:relative;padding-bottom:14px}
 .tl li::before{content:"";position:absolute;left:61px;top:22px;bottom:0;width:2px;background:var(--line)}
 .tl li:last-child::before{display:none}
@@ -115,13 +115,19 @@ ol.tl{list-style:none;margin:0;padding:12px 16px 4px}
 .stop b{font-weight:700}
 .stop p{margin:2px 0 0;font-size:13.5px;color:var(--muted)}
 .stop a.map{font-size:12px;text-decoration:none;margin-left:4px;white-space:nowrap}
+.route{margin:12px 16px 0;padding:10px 12px;border-radius:12px;background:var(--bg);border:1px dashed var(--line)}
+.rt{font-size:11.5px;font-weight:700;color:var(--mentai);letter-spacing:.06em;margin-bottom:6px}
+.rr{display:flex;flex-wrap:wrap;align-items:center;gap:4px 2px;font-size:13px;line-height:1.4}
+.rp{font-weight:700;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:2px 7px}
+.rm{color:var(--sea);font-size:11.5px;padding:0 4px;white-space:nowrap}
+.rm::before{content:"→ "}.rm::after{content:" →"}
 .how{margin-top:6px;font-size:13px;line-height:1.55;color:var(--ink);background:var(--sea-soft);border-radius:8px;padding:6px 10px}
 .how span{display:inline-block;font-size:11px;font-weight:700;color:var(--sea);margin-right:6px;letter-spacing:.04em}
 .daytip{margin:0 16px 16px;padding:10px 12px;border-radius:10px;background:var(--bg);font-size:13px;color:var(--muted)}
 .daytip strong{color:var(--ink)}
 
 /* 其他區塊 */
-.sec{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px}
+.sec{scroll-margin-top:calc(env(safe-area-inset-top,0px) + 96px);background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px}
 .foodgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .check{display:flex;gap:8px;align-items:flex-start;padding:8px 10px;border:1px solid var(--line);border-radius:10px;font-size:13.5px;cursor:pointer;min-width:0}
 .check input{margin-top:4px;accent-color:var(--mentai);flex:0 0 auto}
@@ -179,7 +185,7 @@ footer{text-align:center;font-size:12px;color:var(--muted);padding-bottom:24px}
   <h2 id="go-h">怎麼到福岡</h2>
   <ol class="tl">
     <li><time>飛機</time><div class="stop move"><b>台灣直飛福岡機場（FUK）</b><p>桃園、台中、高雄都有直飛，飛行約 2 小時～2 小時 30 分。有長榮、華航、星宇等全服務航空，也有台灣虎航等廉航，票價差很多，可以比較。</p></div></li>
-    <li><time>入境</time><div class="stop"><b>國際線航廈</b><p>出發前在 Visit Japan Web 填好入境資料，落地出示 QR code 就能快速通關。</p></div></li>
+    <li><time>入境</time><div class="stop"><b>國際線航廈</b><p>出發前在 Visit Japan Web 填好入境資料，落地出示 QR code 就能快速通關。</p><div class="how"><span>怎麼走</span>下機跟著「入國審查 Arrivals」指標走，領完行李出海關就是 1 樓入境大廳。</div></div></li>
     <li><time>進市區</time><div class="stop move"><b>國際線 → 博多站</b><p>國際線 1 樓坐西鐵巴士往「博多巴士總站」，約 20 分鐘直達。或坐免費接駁巴士到國內線航廈（約 15 分），再坐地鐵空港線到博多站（5 分鐘）。</p><div class="how"><span>小提醒</span>回程班機記得要到「國際線」航廈；博多巴士總站有直達巴士。</div></div></li>
   </ol>
 </section>
@@ -191,6 +197,7 @@ footer{text-align:center;font-size:12px;color:var(--muted);padding-bottom:24px}
     <div><h3>抵達博多・屋台初體驗</h3><div class="sub">機場 → 博多站 → 中洲</div>
       <div class="tags"><span class="tag">輕鬆</span><span class="tag hot">屋台</span></div></div>
   </div>
+  <div class="route"><div class="rt">今日交通路線</div><div class="rr"><span class="rp">福岡機場</span><span class="rm">地鐵 5 分</span><span class="rp">博多站・博多城</span><span class="rm">地鐵 2 分</span><span class="rp">櫛田神社</span><span class="rm">步行 3 分</span><span class="rp">運河城</span><span class="rm">步行 10 分</span><span class="rp">中洲屋台</span></div></div>
   <ol class="tl">
     <li><time>午後</time><div class="stop move"><b>福岡機場 → 博多站</b><p>國際線坐巴士直達博多巴士總站約 20 分鐘；國內線坐地鐵 5 分鐘。先到飯店寄行李。</p></div></li>
     <li><time>15:00</time><div class="stop"><b>JR 博多城・屋頂花園</b><a class="map" href="https://www.google.com/maps/dir/?api=1&destination=JR+Hakata+City&travelmode=transit" target="_blank" rel="noopener">導航 ↗</a><p>12 月站前廣場有聖誕燈飾與聖誕市集（約到 12/25）。</p><div class="how"><span>怎麼去</span>博多站直結，從飯店走過去即可。屋頂花園在 AMU PLAZA 9 樓。</div></div></li>
@@ -208,6 +215,7 @@ footer{text-align:center;font-size:12px;color:var(--muted);padding-bottom:24px}
     <div><h3>福岡市區一日</h3><div class="sub">大濠公園 → 天神 → 百道濱</div>
       <div class="tags"><span class="tag">散步</span><span class="tag">購物</span><span class="tag hot">夜景</span></div></div>
   </div>
+  <div class="route"><div class="rt">今日交通路線</div><div class="rr"><span class="rp">博多</span><span class="rm">地鐵 11 分</span><span class="rp">大濠公園</span><span class="rm">步行 10 分</span><span class="rp">福岡城跡</span><span class="rm">地鐵 4 分</span><span class="rp">天神</span><span class="rm">巴士 25 分</span><span class="rp">福岡塔</span><span class="rm">巴士 30 分</span><span class="rp">博多</span></div></div>
   <ol class="tl">
     <li><time>09:00</time><div class="stop"><b>大濠公園</b><a class="map" href="https://www.google.com/maps/dir/?api=1&destination=Ohori+Park&travelmode=transit" target="_blank" rel="noopener">導航 ↗</a><p>繞湖一圈約 2 km，湖畔星巴克吃早餐。地鐵大濠公園站。</p><div class="how"><span>怎麼去</span>地鐵空港線博多站 → 大濠公園站（約 11 分），3 號出口步行 3 分鐘。</div></div></li>
     <li><time>10:30</time><div class="stop"><b>福岡城跡・天守台</b><a class="map" href="https://www.google.com/maps/dir/?api=1&destination=Fukuoka+Castle+Ruins&travelmode=transit" target="_blank" rel="noopener">導航 ↗</a><p>就在公園旁，登上天守台可以眺望市區。</p><div class="how"><span>怎麼去</span>大濠公園東側步行約 10 分鐘。</div></div></li>
@@ -226,6 +234,7 @@ footer{text-align:center;font-size:12px;color:var(--muted);padding-bottom:24px}
     <div><h3>太宰府＋柳川水鄉</h3><div class="sub">西鐵電車一路玩</div>
       <div class="tags"><span class="tag">神社</span><span class="tag">遊船</span><span class="tag hot">鰻魚飯</span></div></div>
   </div>
+  <div class="route"><div class="rt">今日交通路線</div><div class="rr"><span class="rp">天神</span><span class="rm">西鐵 30 分</span><span class="rp">太宰府</span><span class="rm">西鐵 50 分</span><span class="rp">柳川遊船</span><span class="rm">巴士＋西鐵 60 分</span><span class="rp">天神</span></div></div>
   <ol class="tl">
     <li><time>08:30</time><div class="stop move"><b>西鐵福岡（天神）站出發</b><p>買「太宰府・柳川觀光套票」，含電車來回與柳川遊船，比分開買划算。</p></div></li>
     <li><time>09:15</time><div class="stop"><b>太宰府天滿宮</b><a class="map" href="https://www.google.com/maps/dir/?api=1&destination=Dazaifu+Tenmangu&travelmode=transit" target="_blank" rel="noopener">導航 ↗</a><p>拜學問之神菅原道真，摸神牛頭求智慧。早上人少好拍。</p><div class="how"><span>怎麼去</span>西鐵天神大牟田線 → 二日市站換太宰府線 → 太宰府站，約 30 分鐘；出站沿參道步行 5 分鐘。</div></div></li>
@@ -244,6 +253,7 @@ footer{text-align:center;font-size:12px;color:var(--muted);padding-bottom:24px}
     <div><h3>糸島海岸・牡蠣小屋</h3><div class="sub">坐電車＋巴士，冬季限定美味</div>
       <div class="tags"><span class="tag">海景</span><span class="tag hot">烤牡蠣</span><span class="tag">電車＋巴士</span></div></div>
   </div>
+  <div class="route"><div class="rt">今日交通路線</div><div class="rr"><span class="rp">博多</span><span class="rm">地鐵直通筑肥線 40 分</span><span class="rp">筑前前原</span><span class="rm">巴士 25 分</span><span class="rp">岐志牡蠣小屋</span><span class="rm">計程車 15 分</span><span class="rp">二見浦</span><span class="rm">計程車＋電車 60 分</span><span class="rp">博多</span></div></div>
   <ol class="tl">
     <li><time>09:00</time><div class="stop move"><b>地鐵空港線直通 JR 筑肥線 → 筑前前原站</b><p>博多或天神上車不用換車，約 35～40 分鐘。</p></div></li>
     <li><time>10:00</time><div class="stop move"><b>昭和巴士 → 岐志</b><p>前原站北口坐往「岐志」方向的巴士約 25 分鐘。班次約 1 小時 1～2 班，先查好回程時間。</p></div></li>
@@ -263,6 +273,7 @@ footer{text-align:center;font-size:12px;color:var(--muted);padding-bottom:24px}
     <div><h3>由布院小鎮一日遊</h3><div class="sub">坐觀光列車當天來回</div>
       <div class="tags"><span class="tag">觀光列車</span><span class="tag">小鎮散步</span><span class="tag hot">邊走邊吃</span></div></div>
   </div>
+  <div class="route"><div class="rt">今日交通路線</div><div class="rr"><span class="rp">博多</span><span class="rm">由布院之森 2 小時 15 分</span><span class="rp">由布院站</span><span class="rm">步行 10 分</span><span class="rp">湯之坪街道</span><span class="rm">步行 10 分</span><span class="rp">金鱗湖</span><span class="rm">列車或巴士 2 小時 15 分</span><span class="rp">博多</span></div></div>
   <ol class="tl">
     <li><time>09:20</time><div class="stop move"><b>觀光列車「由布院之森」博多 → 由布院</b><a class="map" href="https://www.google.com/maps/dir/?api=1&destination=Yufuin+Station&travelmode=transit" target="_blank" rel="noopener">導航 ↗</a><p>綠色復古列車，約 2 小時 15 分，車上有販賣部和拍照用的制服帽。全車指定席，<b>乘車日前一個月就要劃位</b>。</p><div class="how"><span>怎麼去</span>JR 博多站上車，終點由布院站下車。</div></div></li>
     <li><time>11:40</time><div class="stop"><b>由布院站・COMICO 美術館</b><a class="map" href="https://www.google.com/maps/dir/?api=1&destination=COMICO+ART+MUSEUM+YUFUIN&travelmode=transit" target="_blank" rel="noopener">導航 ↗</a><p>車站是磯崎新設計的黑色木造站房；附近的 COMICO 美術館是隈研吾設計，展出草間彌生、村上隆等作品。</p><div class="how"><span>怎麼去</span>出站步行約 5 分鐘到美術館。</div></div></li>
@@ -270,7 +281,7 @@ footer{text-align:center;font-size:12px;color:var(--muted);padding-bottom:24px}
     <li><time>14:00</time><div class="stop"><b>由布院花卉村</b><a class="map" href="https://www.google.com/maps/dir/?api=1&destination=Yufuin+Floral+Village&travelmode=transit" target="_blank" rel="noopener">導航 ↗</a><p>仿英國科茲窩小鎮的街區，有貓頭鷹森林、小動物和雜貨店，很好拍照。</p><div class="how"><span>怎麼去</span>湯之坪街道中段，步行可到。</div></div></li>
     <li><time>15:00</time><div class="stop"><b>金鱗湖</b><a class="map" href="https://www.google.com/maps/dir/?api=1&destination=Kinrinko+Lake&travelmode=transit" target="_blank" rel="noopener">導航 ↗</a><p>湖邊步道一圈約 15 分鐘，冷天湖面會冒出白色水氣。旁邊的 Marc Chagall 夏卡爾美術館咖啡廳可以看湖。</p><div class="how"><span>怎麼去</span>湯之坪街道走到底，步行約 10 分鐘。</div></div></li>
     <li><time>16:30</time><div class="stop move"><b>由布院 → 博多</b><p>回程坐「由布院之森」或特急「由布號」約 2 小時 15 分；或坐高速巴士約 2 小時 20 分到博多巴士總站。回程也要先劃位或訂票。</p><div class="how"><span>怎麼去</span>由布院站上車；高速巴士在站前的由布院站前巴士中心上車。</div></div></li>
-    <li><time>19:00</time><div class="stop food"><b>博多站晚餐</b><p>回到博多直接在站內或 KITTE 吃晚餐。</p></div></li>
+    <li><time>19:00</time><div class="stop food"><b>博多站晚餐</b><p>回到博多直接在站內或 KITTE 吃晚餐。</p><div class="how"><span>怎麼去</span>列車在 JR 博多站下車；高速巴士在博多巴士總站下車，兩邊都和博多站相連。</div></div></li>
   </ol>
   <div class="daytip"><strong>小提醒：</strong>由布院之森很熱門，去程和回程最好一起劃位。買不到回程就改坐特急由布號或高速巴士。</div>
 </article>
@@ -282,6 +293,7 @@ footer{text-align:center;font-size:12px;color:var(--muted);padding-bottom:24px}
     <div><h3>唐津城・呼子朝市</h3><div class="sub">佐賀海邊小鎮，吃透明活烏賊</div>
       <div class="tags"><span class="tag">海港</span><span class="tag">城下町</span><span class="tag hot">活烏賊</span></div></div>
   </div>
+  <div class="route"><div class="rt">今日交通路線</div><div class="rr"><span class="rp">天神</span><span class="rm">筑肥線 80 分</span><span class="rp">唐津</span><span class="rm">巴士 30 分</span><span class="rp">呼子朝市</span><span class="rm">巴士 30 分</span><span class="rp">唐津城</span><span class="rm">筑肥線 80 分</span><span class="rp">天神</span></div></div>
   <ol class="tl">
     <li><time>07:30</time><div class="stop move"><b>地鐵空港線直通 JR 筑肥線 → 唐津站</b><p>天神上車不用換車，約 1 小時 20 分。</p></div></li>
     <li><time>09:00</time><div class="stop move"><b>昭和巴士 唐津大手口 → 呼子</b><p>約 30 分鐘，班次約 1 小時 1～2 班。</p></div></li>
@@ -302,6 +314,7 @@ footer{text-align:center;font-size:12px;color:var(--muted);padding-bottom:24px}
     <div><h3>小倉・門司港・下關</h3><div class="sub">跨海峽吃河豚壽司</div>
       <div class="tags"><span class="tag">復古建築</span><span class="tag">渡輪</span><span class="tag hot">河豚</span></div></div>
   </div>
+  <div class="route"><div class="rt">今日交通路線</div><div class="rr"><span class="rp">博多</span><span class="rm">新幹線 15 分</span><span class="rp">小倉城</span><span class="rm">JR 15 分</span><span class="rp">門司港</span><span class="rm">渡輪 5 分</span><span class="rp">下關唐戶</span><span class="rm">巴士＋海底步道</span><span class="rp">門司港</span><span class="rm">JR＋新幹線 1 小時</span><span class="rp">博多</span></div></div>
   <ol class="tl">
     <li><time>09:00</time><div class="stop move"><b>新幹線 博多 → 小倉</b><p>約 15 分鐘；坐 JR 在來線約 1 小時，比較便宜。</p></div></li>
     <li><time>09:30</time><div class="stop"><b>小倉城＋旦過市場</b><a class="map" href="https://www.google.com/maps/dir/?api=1&destination=Kokura+Castle&travelmode=transit" target="_blank" rel="noopener">導航 ↗</a><p>小倉城天守閣與日本庭園；旦過市場被稱為北九州的廚房。</p><div class="how"><span>怎麼去</span>小倉站南口步行約 15 分鐘到小倉城；旦過市場再步行約 10 分鐘。</div></div></li>
@@ -320,6 +333,7 @@ footer{text-align:center;font-size:12px;color:var(--muted);padding-bottom:24px}
     <div><h3>最後採買・回家</h3><div class="sub">博多站 → 福岡機場</div>
       <div class="tags"><span class="tag">伴手禮</span><span class="tag">機場近</span></div></div>
   </div>
+  <div class="route"><div class="rt">今日交通路線</div><div class="rr"><span class="rp">飯店</span><span class="rm">步行</span><span class="rp">博多阪急</span><span class="rm">地鐵 2 分</span><span class="rp">祇園（煎餃）</span><span class="rm">巴士 20 分</span><span class="rp">福岡機場國際線</span></div></div>
   <ol class="tl">
     <li><time>09:30</time><div class="stop"><b>博多阪急・明太子＋伴手禮</b><p>博多通りもん、明太子、Amaou 草莓甜點（12 月起產季），都可以在博多站一次買齊。</p><div class="how"><span>怎麼去</span>博多站直結，地下 1 樓是伴手禮區。</div></div></li>
     <li><time>11:00</time><div class="stop food"><b>最後一餐・一口煎餃</b><p>博多祇園鐵なべ或博多站內餐廳。</p><div class="how"><span>怎麼去</span>地鐵博多站 → 祇園站，步行約 3 分鐘；或從博多站走約 12 分鐘。</div></div></li>
