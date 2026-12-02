@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="福岡 8 天 7 夜自由行：博多屋台、太宰府、糸島牡蠣、熊本城、呼子活烏賊、門司港。全程坐電車，每日時間軸與必吃清單。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="福岡八日行｜8 天 7 夜自由行行程">
+<meta property="og:description" content="博多屋台、太宰府、糸島牡蠣、熊本城、呼子活烏賊、門司港。全程坐電車，住同一間飯店。">
+<meta property="og:url" content="https://alicebibo.github.io/fukuoka-trip/">
+<meta property="og:image" content="https://alicebibo.github.io/fukuoka-trip/cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}[hidden]{display:none!important}img{max-width:100%}</style>
+<title>福岡八日行</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700;900&family=DM+Mono:wght@500&display=swap">
+<style>
+/* 版面：手機優先的單欄行程卡，頂部日期籤條黏住，每天一條時間軸 */
+:root{
+  --bg:#f3f5f8; --surface:#ffffff; --ink:#18213a; --muted:#5d6782;
+  --line:#dde2ec; --indigo:#1f3a6e; --mentai:#d8475c; --mentai-soft:#fbe7ea;
+  --sea:#2b7a8c; --sea-soft:#e1f0f3; --hero-fg:#ffffff;
+  --display:"Noto Serif TC","Songti TC",serif;
+  --body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  --mono:"DM Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1424; --surface:#171e33; --ink:#e8ecf6; --muted:#9aa4c2;
+  --line:#2a3452; --indigo:#8fb0ee; --mentai:#ff7d8f; --mentai-soft:#3a1f2a;
+  --sea:#6cc3d4; --sea-soft:#163038; --hero-fg:#ffffff; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1424; --surface:#171e33; --ink:#e8ecf6; --muted:#9aa4c2;
+  --line:#2a3452; --indigo:#8fb0ee; --mentai:#ff7d8f; --mentai-soft:#3a1f2a;
+  --sea:#6cc3d4; --sea-soft:#163038; --hero-fg:#ffffff; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.65;margin:0}
+.wrap{max-width:640px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+a{color:var(--sea)}
+a:focus-visible,button:focus-visible,input:focus-visible+span{outline:2px solid var(--mentai);outline-offset:2px}
+
+/* Hero */
+.hero{margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 2.4rem);padding-bottom:2rem;
+  background:linear-gradient(160deg,#1a2f5c 0%,#24477f 55%,#2b7a8c 100%);color:var(--hero-fg);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-60px;top:-40px;width:220px;height:220px;border-radius:50%;
+  background:radial-gradient(circle,#d8475c 0 38%,transparent 39%);opacity:.9}
+.hero .wrap{position:relative;z-index:1}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.12em;opacity:.85;text-transform:uppercase}
+.hero h1{font-family:var(--display);font-weight:900;font-size:clamp(34px,10vw,48px);line-height:1.15;margin:.35rem 0 .6rem;text-wrap:balance}
+.hero p{margin:0;opacity:.9;max-width:34em}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:1.3rem}
+.fact{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:.55rem .7rem}
+.fact b{display:block;font-family:var(--mono);font-size:18px}
+.fact span{font-size:12px;opacity:.85}
+
+/* 黏住的日期籤 */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--surface)}
+.daynav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--surface);border-bottom:1px solid var(--line)}
+.daynav .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:10px;scrollbar-width:none}
+.daynav .wrap::-webkit-scrollbar{display:none}
+@media (min-width:700px){.daynav .wrap{flex-wrap:wrap;justify-content:center;overflow-x:visible;max-width:1000px}}
+.daynav a{flex:0 0 auto;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:13px;font-weight:500;white-space:nowrap}
+.daynav a.on{background:var(--indigo);border-color:var(--indigo);color:var(--surface)}
+
+main .wrap{display:flex;flex-direction:column;gap:18px;padding-block:20px 40px}
+
+/* 住宿條 */
+.stays{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.stays h2,.sec h2{font-family:var(--display);font-size:19px;margin:0 0 .6rem}
+.staybar{display:flex;height:30px;border-radius:8px;overflow:hidden;font-size:12px;font-weight:700}
+.staybar div{display:flex;align-items:center;justify-content:center;color:#fff;min-width:0}
+.s-hakata{background:#24477f;flex:4}.s-yufu{background:#d8475c;flex:1}.s-hakata2{background:#24477f;flex:2}
+.staylegend{display:flex;justify-content:space-between;font-family:var(--mono);font-size:11px;color:var(--muted);margin-top:4px}
+.stays p{margin:.6rem 0 0;font-size:13px;color:var(--muted)}
+
+/* 每天卡片 */
+.day{background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;scroll-margin-top:calc(env(safe-area-inset-top,0px) + 64px)}
+.dayhead{display:flex;gap:12px;align-items:flex-start;padding:16px 16px 12px;border-bottom:1px dashed var(--line)}
+.daynum{flex:0 0 auto;width:52px;text-align:center;border-radius:12px;background:var(--mentai-soft);color:var(--mentai);padding:6px 0}
+.daynum b{display:block;font-family:var(--mono);font-size:22px;line-height:1.1}
+.daynum span{font-size:11px;font-weight:700;letter-spacing:.08em}
+.dayhead h3{font-family:var(--display);font-size:20px;margin:0;line-height:1.3;text-wrap:balance}
+.dayhead .sub{font-size:13px;color:var(--muted);margin-top:2px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tag{font-size:11.5px;padding:2px 8px;border-radius:6px;background:var(--sea-soft);color:var(--sea);font-weight:500}
+.tag.hot{background:var(--mentai-soft);color:var(--mentai)}
+
+ol.tl{list-style:none;margin:0;padding:12px 16px 4px}
+.tl li{display:grid;grid-template-columns:50px 1fr;gap:10px;position:relative;padding-bottom:14px}
+.tl li::before{content:"";position:absolute;left:61px;top:22px;bottom:0;width:2px;background:var(--line)}
+.tl li:last-child::before{display:none}
+.tl time{font-family:var(--mono);font-size:12.5px;color:var(--muted);padding-top:2px;font-variant-numeric:tabular-nums}
+.tl .stop{position:relative;padding-left:18px;min-width:0}
+.tl .stop::before{content:"";position:absolute;left:-1px;top:7px;width:10px;height:10px;border-radius:50%;background:var(--surface);border:2.5px solid var(--indigo)}
+.tl .stop.food::before{border-color:var(--mentai)}
+.tl .stop.move::before{border-color:var(--sea);border-style:dotted}
+.stop b{font-weight:700}
+.stop p{margin:2px 0 0;font-size:13.5px;color:var(--muted)}
+.stop a.map{font-size:12px;text-decoration:none;margin-left:4px;white-space:nowrap}
+.daytip{margin:0 16px 16px;padding:10px 12px;border-radius:10px;background:var(--bg);font-size:13px;color:var(--muted)}
+.daytip strong{color:var(--ink)}
+
+/* 其他區塊 */
+.sec{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px}
+.foodgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.check{display:flex;gap:8px;align-items:flex-start;padding:8px 10px;border:1px solid var(--line);border-radius:10px;font-size:13.5px;cursor:pointer;min-width:0}
+.check input{margin-top:4px;accent-color:var(--mentai);flex:0 0 auto}
+.check small{display:block;color:var(--muted);font-size:12px}
+.check:has(input:checked){background:var(--mentai-soft);border-color:transparent}
+.check:has(input:checked) span b{text-decoration:line-through;text-decoration-color:var(--mentai)}
+.list{display:flex;flex-direction:column;gap:8px}
+.tips{margin:0;padding-left:1.1em;display:flex;flex-direction:column;gap:6px;font-size:14px}
+.tips b{color:var(--indigo)}
+.progress{font-family:var(--mono);font-size:12px;color:var(--muted);float:right;margin-top:4px}
+.totop{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:20;
+  display:flex;align-items:center;gap:4px;border:0;border-radius:999px;padding:10px 16px;background:var(--indigo);color:var(--surface);
+  font:700 14px var(--body);box-shadow:0 4px 14px rgba(15,20,36,.25);cursor:pointer}
+footer{text-align:center;font-size:12px;color:var(--muted);padding-bottom:24px}
+@media (max-width:380px){.foodgrid{grid-template-columns:1fr}.facts{grid-template-columns:repeat(3,1fr)}}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Fukuoka · Kyushu · 8D7N</div>
+    <h1>福岡八日行</h1>
+    <p>博多吃屋台、太宰府拜天神、糸島烤牡蠣、熊本看城、呼子吃活烏賊、門司港看海峽。全程坐電車，住同一間飯店。</p>
+    <div class="facts">
+      <div class="fact"><b>8天7夜</b><span>行程長度</span></div>
+      <div class="fact"><b>5–13°C</b><span>12 月均溫</span></div>
+      <div class="fact"><b>0 次</b><span>換飯店</span></div>
+    </div>
+  </div>
+</header>
+
+<nav class="daynav" aria-label="日期">
+  <div class="wrap" id="nav">
+    <a href="#d1">D1 抵達</a><a href="#d2">D2 市區</a><a href="#d3">D3 太宰府</a><a href="#d4">D4 糸島</a>
+    <a href="#d5">D5 熊本</a><a href="#d6">D6 唐津</a><a href="#d7">D7 門司港</a><a href="#d8">D8 回程</a>
+    <a href="#food">美食</a><a href="#prep">準備</a>
+  </div>
+</nav>
+
+<main>
+<div class="wrap">
+
+<section class="stays" aria-label="住宿安排">
+  <h2>住宿安排</h2>
+  <div class="staybar"><div class="s-hakata">博多站周邊 連住 7 晚</div></div>
+  <div class="staylegend"><span>D1</span><span>D8</span></div>
+  <p>每天從博多出發當日來回，不用搬行李。博多站是新幹線、JR、地鐵和機場巴士的交會點，去哪都方便。</p>
+</section>
+
+<!-- D1 -->
+<article class="day" id="d1">
+  <div class="dayhead">
+    <div class="daynum"><span>DAY</span><b>1</b></div>
+    <div><h3>抵達博多・屋台初體驗</h3><div class="sub">機場 → 博多站 → 中洲</div>
+      <div class="tags"><span class="tag">輕鬆</span><span class="tag hot">屋台</span></div></div>
+  </div>
+  <ol class="tl">
+    <li><time>午後</time><div class="stop move"><b>福岡機場 → 博多站</b><p>國際線坐巴士直達博多巴士總站約 20 分鐘；國內線坐地鐵 5 分鐘。先到飯店寄行李。</p></div></li>
+    <li><time>15:00</time><div class="stop"><b>JR 博多城・屋頂花園</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=JR+Hakata+City" target="_blank" rel="noopener">地圖 ↗</a><p>12 月站前廣場有聖誕燈飾與聖誕市集（約到 12/25）。</p></div></li>
+    <li><time>16:30</time><div class="stop"><b>櫛田神社</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Kushida+Shrine+Fukuoka" target="_blank" rel="noopener">地圖 ↗</a><p>博多總鎮守，境內展示高大華麗的祇園山笠「飾山笠」。</p></div></li>
+    <li><time>17:30</time><div class="stop"><b>博多運河城</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Canal+City+Hakata" target="_blank" rel="noopener">地圖 ↗</a><p>整點有運河噴水秀，5 樓是拉麵競技場。</p></div></li>
+    <li><time>19:00</time><div class="stop food"><b>中洲屋台街</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Nakasu+Yatai" target="_blank" rel="noopener">地圖 ↗</a><p>河邊路邊攤吃豚骨拉麵、關東煮、烤雞串。多數只收現金，一攤點一兩樣就換下一攤。</p></div></li>
+  </ol>
+  <div class="daytip"><strong>小提醒：</strong>屋台下雨或強風可能不開；中洲人多，天神或長濱一帶的屋台比較好排。</div>
+</article>
+
+<!-- D2 -->
+<article class="day" id="d2">
+  <div class="dayhead">
+    <div class="daynum"><span>DAY</span><b>2</b></div>
+    <div><h3>福岡市區一日</h3><div class="sub">大濠公園 → 天神 → 百道濱</div>
+      <div class="tags"><span class="tag">散步</span><span class="tag">購物</span><span class="tag hot">夜景</span></div></div>
+  </div>
+  <ol class="tl">
+    <li><time>09:00</time><div class="stop"><b>大濠公園</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Ohori+Park" target="_blank" rel="noopener">地圖 ↗</a><p>繞湖一圈約 2 km，湖畔星巴克吃早餐。地鐵大濠公園站。</p></div></li>
+    <li><time>10:30</time><div class="stop"><b>福岡城跡・天守台</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Fukuoka+Castle+Ruins" target="_blank" rel="noopener">地圖 ↗</a><p>就在公園旁，登上天守台可以眺望市區。</p></div></li>
+    <li><time>12:00</time><div class="stop food"><b>天神午餐・水炊雞肉鍋</b><p>華味鳥或博多華味鳥天神店，濃白雞湯最後加飯做雜炊。</p></div></li>
+    <li><time>13:30</time><div class="stop"><b>天神購物＋警固神社</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Tenjin+Underground+City" target="_blank" rel="noopener">地圖 ↗</a><p>天神地下街、大丸、岩田屋、PARCO。逛累了到警固神社旁的公園休息。</p></div></li>
+    <li><time>16:30</time><div class="stop move"><b>巴士往百道濱</b><p>天神坐西鐵巴士約 25 分鐘到福岡塔。</p></div></li>
+    <li><time>17:00</time><div class="stop"><b>百道濱海濱公園・福岡塔</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Fukuoka+Tower" target="_blank" rel="noopener">地圖 ↗</a><p>12 月日落約 17:15，先在海灘看夕陽，再上塔看夜景。</p></div></li>
+    <li><time>19:30</time><div class="stop food"><b>晚餐・牛腸鍋（もつ鍋）</b><p>おおやま或やま中，味噌和醬油口味各有擁護者。</p></div></li>
+  </ol>
+</article>
+
+<!-- D3 -->
+<article class="day" id="d3">
+  <div class="dayhead">
+    <div class="daynum"><span>DAY</span><b>3</b></div>
+    <div><h3>太宰府＋柳川水鄉</h3><div class="sub">西鐵電車一路玩</div>
+      <div class="tags"><span class="tag">神社</span><span class="tag">遊船</span><span class="tag hot">鰻魚飯</span></div></div>
+  </div>
+  <ol class="tl">
+    <li><time>08:30</time><div class="stop move"><b>西鐵福岡（天神）站出發</b><p>買「太宰府・柳川觀光套票」，含電車來回與柳川遊船，比分開買划算。</p></div></li>
+    <li><time>09:15</time><div class="stop"><b>太宰府天滿宮</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Dazaifu+Tenmangu" target="_blank" rel="noopener">地圖 ↗</a><p>拜學問之神菅原道真，摸神牛頭求智慧。早上人少好拍。</p></div></li>
+    <li><time>10:30</time><div class="stop food"><b>表參道・梅枝餅＋隈研吾星巴克</b><p>現烤梅枝餅一個約 150 日圓；星巴克是兩千根木條交織的建築。</p></div></li>
+    <li><time>12:00</time><div class="stop move"><b>太宰府 → 柳川</b><p>西鐵電車經西鐵二日市轉車，約 50 分鐘。</p></div></li>
+    <li><time>13:00</time><div class="stop food"><b>柳川鰻魚蒸籠飯</b><p>元祖本吉屋或若松屋，鰻魚和醬汁飯一起蒸過，冬天吃很暖。</p></div></li>
+    <li><time>14:30</time><div class="stop"><b>柳川川下り遊船</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Yanagawa+River+Cruise" target="_blank" rel="noopener">地圖 ↗</a><p>約 70 分鐘。冬季（約 12 月～2 月）船上有暖桌「こたつ舟」。</p></div></li>
+    <li><time>17:30</time><div class="stop move"><b>回天神</b><p>西鐵特急約 50 分鐘，晚上在天神自由逛。</p></div></li>
+  </ol>
+</article>
+
+<!-- D4 -->
+<article class="day" id="d4">
+  <div class="dayhead">
+    <div class="daynum"><span>DAY</span><b>4</b></div>
+    <div><h3>糸島海岸・牡蠣小屋</h3><div class="sub">坐電車＋巴士，冬季限定美味</div>
+      <div class="tags"><span class="tag">海景</span><span class="tag hot">烤牡蠣</span><span class="tag">電車＋巴士</span></div></div>
+  </div>
+  <ol class="tl">
+    <li><time>09:00</time><div class="stop move"><b>地鐵空港線直通 JR 筑肥線 → 筑前前原站</b><p>博多或天神上車不用換車，約 35～40 分鐘。</p></div></li>
+    <li><time>10:00</time><div class="stop move"><b>昭和巴士 → 岐志</b><p>前原站北口坐往「岐志」方向的巴士約 25 分鐘。班次約 1 小時 1～2 班，先查好回程時間。</p></div></li>
+    <li><time>10:30</time><div class="stop food"><b>岐志漁港 牡蠣小屋</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Kishi+Fishing+Port+Itoshima+Kaki+Goya" target="_blank" rel="noopener">地圖 ↗</a><p>整籃牡蠣自己烤，也有扇貝、烤飯糰。季節約 11 月～3 月。早點到不用排隊，衣服會沾味道。</p></div></li>
+    <li><time>12:30</time><div class="stop move"><b>計程車 → 櫻井二見浦</b><p>約 15 分鐘。2 人以上分攤很划算，也可以請司機等候或叫車回程。</p></div></li>
+    <li><time>13:00</time><div class="stop"><b>櫻井二見浦・夫婦岩＋海景咖啡</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Sakurai+Futamigaura" target="_blank" rel="noopener">地圖 ↗</a><p>海中夫婦岩與白色鳥居。旁邊就有海景咖啡和「天使之翼」鞦韆可以拍照。</p></div></li>
+    <li><time>15:30</time><div class="stop move"><b>計程車回筑前前原站 → 博多</b><p>約 20 分鐘到車站，再坐筑肥線直通地鐵回市區。</p></div></li>
+    <li><time>18:00</time><div class="stop food"><b>博多站晚餐・豚骨拉麵</b><p>一蘭總店或 Shin Shin。</p></div></li>
+  </ol>
+  <div class="daytip"><strong>不想坐計程車：</strong>可以只去牡蠣小屋，吃完坐巴士回前原，下午回天神逛街。</div>
+</article>
+
+<!-- D5 -->
+<article class="day" id="d5">
+  <div class="dayhead">
+    <div class="daynum"><span>DAY</span><b>5</b></div>
+    <div><h3>熊本城・熊本熊</h3><div class="sub">新幹線 35 分鐘一日遊</div>
+      <div class="tags"><span class="tag">新幹線</span><span class="tag">城跡</span><span class="tag hot">熊本拉麵</span></div></div>
+  </div>
+  <ol class="tl">
+    <li><time>09:00</time><div class="stop move"><b>九州新幹線 博多 → 熊本</b><p>最快約 35 分鐘。熊本站坐市電（路面電車）約 15 分鐘到「熊本城・市役所前」。</p></div></li>
+    <li><time>10:00</time><div class="stop"><b>熊本城</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Kumamoto+Castle" target="_blank" rel="noopener">地圖 ↗</a><p>日本三名城之一，地震後修復的天守閣已重新開放，從高架參觀步道看修復中的石牆。</p></div></li>
+    <li><time>12:00</time><div class="stop food"><b>櫻之馬場 城彩苑</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Sakuranobaba+Johsaien" target="_blank" rel="noopener">地圖 ↗</a><p>城下町風格美食街，吃熊本拉麵（蒜油黑湯）、太平燕或馬肉料理。</p></div></li>
+    <li><time>14:00</time><div class="stop"><b>熊本熊廣場</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Kumamon+Square" target="_blank" rel="noopener">地圖 ↗</a><p>熊本熊的辦公室，有時間表可以看牠本尊出場，周邊商品很齊全。</p></div></li>
+    <li><time>15:30</time><div class="stop"><b>上通・下通商店街</b><p>長長的拱廊商店街，逛藥妝和咖啡廳。</p></div></li>
+    <li><time>17:30</time><div class="stop move"><b>新幹線回博多</b><p>晚上可以去天神或中洲吃第二攤屋台。</p></div></li>
+  </ol>
+  <div class="daytip"><strong>小提醒：</strong>熊本熊出場時間每天不同，出發前看一下熊本熊廣場官網的行程表。</div>
+</article>
+
+<!-- D6 -->
+<article class="day" id="d6">
+  <div class="dayhead">
+    <div class="daynum"><span>DAY</span><b>6</b></div>
+    <div><h3>唐津城・呼子朝市</h3><div class="sub">佐賀海邊小鎮，吃透明活烏賊</div>
+      <div class="tags"><span class="tag">海港</span><span class="tag">城下町</span><span class="tag hot">活烏賊</span></div></div>
+  </div>
+  <ol class="tl">
+    <li><time>07:30</time><div class="stop move"><b>地鐵空港線直通 JR 筑肥線 → 唐津站</b><p>天神上車不用換車，約 1 小時 20 分。</p></div></li>
+    <li><time>09:00</time><div class="stop move"><b>昭和巴士 唐津大手口 → 呼子</b><p>約 30 分鐘，班次約 1 小時 1～2 班。</p></div></li>
+    <li><time>09:30</time><div class="stop"><b>呼子朝市</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Yobuko+Morning+Market" target="_blank" rel="noopener">地圖 ↗</a><p>日本三大朝市之一，約 7:30～12:00，賣魚乾、海鮮和在地蔬果。</p></div></li>
+    <li><time>11:00</time><div class="stop food"><b>呼子活烏賊生魚片</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Kawataro+Yobuko" target="_blank" rel="noopener">地圖 ↗</a><p>河太郎或萬坊，透明的活烏賊做成生魚片，剩下的腳可以炸成天婦羅。</p></div></li>
+    <li><time>13:00</time><div class="stop move"><b>巴士回唐津</b></div></li>
+    <li><time>14:00</time><div class="stop"><b>唐津城</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Karatsu+Castle" target="_blank" rel="noopener">地圖 ↗</a><p>建在海邊的城，天守閣上看得到唐津灣和虹之松原。有斜坡電梯可以上去。</p></div></li>
+    <li><time>15:30</time><div class="stop"><b>唐津城下町散步</b><p>舊高取邸、曳山展示場（唐津くんち的巨大花車）。</p></div></li>
+    <li><time>17:00</time><div class="stop move"><b>筑肥線回天神</b><p>晚餐在天神吃牛腸鍋或水炊。</p></div></li>
+  </ol>
+  <div class="daytip"><strong>早起提醒：</strong>朝市中午就收了，最晚 8 點前從天神出發。</div>
+</article>
+
+<!-- D7 -->
+<article class="day" id="d7">
+  <div class="dayhead">
+    <div class="daynum"><span>DAY</span><b>7</b></div>
+    <div><h3>小倉・門司港・下關</h3><div class="sub">跨海峽吃河豚壽司</div>
+      <div class="tags"><span class="tag">復古建築</span><span class="tag">渡輪</span><span class="tag hot">河豚</span></div></div>
+  </div>
+  <ol class="tl">
+    <li><time>09:00</time><div class="stop move"><b>新幹線 博多 → 小倉</b><p>約 15 分鐘；坐 JR 在來線約 1 小時，比較便宜。</p></div></li>
+    <li><time>09:30</time><div class="stop"><b>小倉城＋旦過市場</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Kokura+Castle" target="_blank" rel="noopener">地圖 ↗</a><p>小倉城天守閣與日本庭園；旦過市場被稱為北九州的廚房。</p></div></li>
+    <li><time>11:30</time><div class="stop"><b>門司港懷舊區</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Mojiko+Retro" target="_blank" rel="noopener">地圖 ↗</a><p>大正時代的門司港站、舊門司稅關、藍翼吊橋。</p></div></li>
+    <li><time>12:30</time><div class="stop move"><b>關門聯絡船 → 下關唐戶</b><p>渡輪 5 分鐘就到本州。</p></div></li>
+    <li><time>12:40</time><div class="stop food"><b>唐戶市場</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Karato+Market" target="_blank" rel="noopener">地圖 ↗</a><p>河豚壽司、海鮮丼。「活きいき馬關街」攤位只在<b>週五～週日與假日</b>，排 D7 時對一下星期。</p></div></li>
+    <li><time>14:30</time><div class="stop"><b>關門海峽步道</b><p>走海底隧道從本州走回九州，約 780 公尺，中間有縣界線可以拍照。</p></div></li>
+    <li><time>16:30</time><div class="stop food"><b>門司港燒咖哩</b><p>當地名物，吃完看門司港夜景再回博多。</p></div></li>
+  </ol>
+</article>
+
+<!-- D8 -->
+<article class="day" id="d8">
+  <div class="dayhead">
+    <div class="daynum"><span>DAY</span><b>8</b></div>
+    <div><h3>最後採買・回家</h3><div class="sub">博多站 → 福岡機場</div>
+      <div class="tags"><span class="tag">伴手禮</span><span class="tag">機場近</span></div></div>
+  </div>
+  <ol class="tl">
+    <li><time>09:30</time><div class="stop"><b>博多阪急・明太子＋伴手禮</b><p>博多通りもん、明太子、Amaou 草莓甜點（12 月起產季），都可以在博多站一次買齊。</p></div></li>
+    <li><time>11:00</time><div class="stop food"><b>最後一餐・一口煎餃</b><p>博多祇園鐵なべ或博多站內餐廳。</p></div></li>
+    <li><time>12:30</time><div class="stop move"><b>前往福岡機場</b><p>國際線：博多巴士總站坐直達巴士約 20 分鐘。建議起飛前 2 小時到。</p></div></li>
+  </ol>
+  <div class="daytip"><strong>注意：</strong>明太子是生鮮品，大多不能帶回台灣，可在當地吃或買常溫的明太子仙貝、明太醬。</div>
+</article>
+
+<!-- 美食 -->
+<section class="sec" id="food" aria-labelledby="food-h">
+  <span class="progress" id="food-count"></span>
+  <h2 id="food-h">必吃清單</h2>
+  <div class="foodgrid">
+    <label class="check"><input type="checkbox" id="f1"><span><b>博多豚骨拉麵</b><small>一蘭總店・Shin Shin</small></span></label>
+    <label class="check"><input type="checkbox" id="f2"><span><b>牛腸鍋</b><small>おおやま・やま中</small></span></label>
+    <label class="check"><input type="checkbox" id="f3"><span><b>水炊雞肉鍋</b><small>華味鳥・とり田</small></span></label>
+    <label class="check"><input type="checkbox" id="f4"><span><b>屋台關東煮</b><small>中洲・天神</small></span></label>
+    <label class="check"><input type="checkbox" id="f5"><span><b>梅枝餅</b><small>太宰府參道</small></span></label>
+    <label class="check"><input type="checkbox" id="f6"><span><b>鰻魚蒸籠飯</b><small>柳川</small></span></label>
+    <label class="check"><input type="checkbox" id="f7"><span><b>烤牡蠣吃到飽</b><small>糸島牡蠣小屋</small></span></label>
+    <label class="check"><input type="checkbox" id="f8"><span><b>活烏賊生魚片</b><small>呼子</small></span></label>
+    <label class="check"><input type="checkbox" id="f9"><span><b>河豚壽司</b><small>唐戶市場</small></span></label>
+    <label class="check"><input type="checkbox" id="f10"><span><b>燒咖哩</b><small>門司港</small></span></label>
+    <label class="check"><input type="checkbox" id="f11"><span><b>一口煎餃</b><small>博多祇園鐵なべ</small></span></label>
+    <label class="check"><input type="checkbox" id="f12"><span><b>Amaou 草莓</b><small>12 月起產季</small></span></label>
+  </div>
+</section>
+
+<!-- 出發前準備 -->
+<section class="sec" id="prep" aria-labelledby="prep-h">
+  <span class="progress" id="prep-count"></span>
+  <h2 id="prep-h">出發前準備</h2>
+  <div class="list">
+    <label class="check"><input type="checkbox" id="p1"><span><b>訂博多站周邊飯店 7 晚</b><small>連住同一間，選走路 5 分鐘內到車站的</small></span></label>
+    <label class="check"><input type="checkbox" id="p3"><span><b>評估「北九州 JR Pass 3 日券」</b><small>D5 熊本新幹線＋D6 唐津＋D7 小倉，先算是否比單買划算（地鐵段不含）</small></span></label>
+    <label class="check"><input type="checkbox" id="p4"><span><b>查好糸島、呼子的巴士時刻</b><small>昭和巴士班次少，先存回程時間</small></span></label>
+    <label class="check"><input type="checkbox" id="p5"><span><b>Visit Japan Web 填好入境資料</b><small>入境與海關 QR code</small></span></label>
+    <label class="check"><input type="checkbox" id="p6"><span><b>IC 卡（Suica / 手機 Suica）</b><small>地鐵、西鐵、巴士、便利商店都能用</small></span></label>
+    <label class="check"><input type="checkbox" id="p7"><span><b>日幣現金</b><small>屋台、牡蠣小屋、參道小吃多只收現金</small></span></label>
+    <label class="check"><input type="checkbox" id="p8"><span><b>網卡或 eSIM</b><small>8 天份</small></span></label>
+    <label class="check"><input type="checkbox" id="p9"><span><b>厚外套、圍巾、暖暖包</b><small>早晚約 5°C，金鱗湖清晨更冷</small></span></label>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="tip-h">
+  <h2 id="tip-h">交通小抄</h2>
+  <ul class="tips">
+    <li><b>市區</b>：地鐵空港線串起機場、博多、中洲川端、天神，夠用了。</li>
+    <li><b>太宰府・柳川</b>：從天神坐西鐵，買觀光套票。</li>
+    <li><b>糸島・唐津</b>：地鐵空港線直通 JR 筑肥線，天神、博多上車不用換車，再轉昭和巴士。</li>
+    <li><b>熊本・小倉</b>：坐新幹線最快，搭配北九州 JR Pass 計算。</li>
+    <li><b>Google 地圖</b>：日本的電車轉乘查詢很準，可以直接用。</li>
+  </ul>
+</section>
+
+<footer>時間與營業資訊依各店家與官網公告為準・勾選紀錄只存在你自己的瀏覽器</footer>
+</div>
+</main>
+
+<button class="totop" id="totop" type="button" hidden aria-label="回到頂端">↑ 回到頂端</button>
+
+<script>
+(function(){
+  const top=document.getElementById('totop');
+  top.addEventListener('click',()=>{window.scrollTo({top:0});history.replaceState(null,'',location.pathname+location.search)});
+  const showTop=()=>{top.hidden=window.scrollY<500};
+  window.addEventListener('scroll',showTop,{passive:true}); showTop();
+  const KEY='fukuoka8d-checks';
+  let saved={};
+  try{saved=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){}
+  const boxes=[...document.querySelectorAll('.check input')];
+  function count(){
+    const f=boxes.filter(b=>b.id.startsWith('f')), p=boxes.filter(b=>b.id.startsWith('p'));
+    document.getElementById('food-count').textContent=f.filter(b=>b.checked).length+' / '+f.length+' 吃過';
+    document.getElementById('prep-count').textContent=p.filter(b=>b.checked).length+' / '+p.length+' 完成';
+  }
+  boxes.forEach(b=>{
+    if(saved[b.id]) b.checked=true;
+    b.addEventListener('change',()=>{saved[b.id]=b.checked;try{localStorage.setItem(KEY,JSON.stringify(saved))}catch(e){}count();});
+  });
+  count();
+
+  // 捲動時高亮目前的日期籤
+  const links=[...document.querySelectorAll('#nav a')];
+  const targets=links.map(a=>document.querySelector(a.getAttribute('href')));
+  function mark(){
+    const y=window.scrollY+140; let idx=-1;
+    targets.forEach((t,i)=>{if(t&&t.offsetTop<=y) idx=i});
+    links.forEach((a,i)=>a.classList.toggle('on',i===idx));
+    const nav=links[0].parentElement;
+    if(nav.scrollWidth<=nav.clientWidth) return;
+    const l=idx<0?0:links[idx].offsetLeft-nav.offsetLeft-nav.clientWidth/2+links[idx].clientWidth/2;
+    if(Math.abs(nav.scrollLeft-l)>40) nav.scrollTo({left:Math.max(0,l),behavior:'smooth'});
+  }
+  window.addEventListener('scroll',mark,{passive:true}); mark();
+})();
+</script>
+
+</body>
+</html>
