@@ -100,6 +100,8 @@ ol.tl{list-style:none;margin:0;padding:12px 16px 4px}
 .stop b{font-weight:700}
 .stop p{margin:2px 0 0;font-size:13.5px;color:var(--muted)}
 .stop a.map{font-size:12px;text-decoration:none;margin-left:4px;white-space:nowrap}
+.how{margin-top:6px;font-size:13px;line-height:1.55;color:var(--ink);background:var(--sea-soft);border-radius:8px;padding:6px 10px}
+.how span{display:inline-block;font-size:11px;font-weight:700;color:var(--sea);margin-right:6px;letter-spacing:.04em}
 .daytip{margin:0 16px 16px;padding:10px 12px;border-radius:10px;background:var(--bg);font-size:13px;color:var(--muted)}
 .daytip strong{color:var(--ink)}
 
@@ -141,7 +143,7 @@ footer{text-align:center;font-size:12px;color:var(--muted);padding-bottom:24px}
 
 <nav class="daynav" aria-label="日期">
   <div class="wrap" id="nav">
-    <a href="#d1">D1 抵達</a><a href="#d2">D2 市區</a><a href="#d3">D3 太宰府</a><a href="#d4">D4 糸島</a>
+    <a href="#getthere">交通</a><a href="#d1">D1 抵達</a><a href="#d2">D2 市區</a><a href="#d3">D3 太宰府</a><a href="#d4">D4 糸島</a>
     <a href="#d5">D5 熊本</a><a href="#d6">D6 唐津</a><a href="#d7">D7 門司港</a><a href="#d8">D8 回程</a>
     <a href="#food">美食</a><a href="#prep">準備</a>
   </div>
@@ -157,6 +159,15 @@ footer{text-align:center;font-size:12px;color:var(--muted);padding-bottom:24px}
   <p>每天從博多出發當日來回，不用搬行李。博多站是新幹線、JR、地鐵和機場巴士的交會點，去哪都方便。</p>
 </section>
 
+<section class="sec" id="getthere" aria-labelledby="go-h">
+  <h2 id="go-h">怎麼到福岡</h2>
+  <ol class="tl">
+    <li><time>飛機</time><div class="stop move"><b>台灣直飛福岡機場（FUK）</b><p>桃園、台中、高雄都有直飛，飛行約 2 小時～2 小時 30 分。有長榮、華航、星宇等全服務航空，也有台灣虎航等廉航，票價差很多，可以比較。</p></div></li>
+    <li><time>入境</time><div class="stop"><b>國際線航廈</b><p>出發前在 Visit Japan Web 填好入境資料，落地出示 QR code 就能快速通關。</p></div></li>
+    <li><time>進市區</time><div class="stop move"><b>國際線 → 博多站</b><p>國際線 1 樓坐西鐵巴士往「博多巴士總站」，約 20 分鐘直達。或坐免費接駁巴士到國內線航廈（約 15 分），再坐地鐵空港線到博多站（5 分鐘）。</p><div class="how"><span>小提醒</span>回程班機記得要到「國際線」航廈；博多巴士總站有直達巴士。</div></div></li>
+  </ol>
+</section>
+
 <!-- D1 -->
 <article class="day" id="d1">
   <div class="dayhead">
@@ -166,10 +177,10 @@ footer{text-align:center;font-size:12px;color:var(--muted);padding-bottom:24px}
   </div>
   <ol class="tl">
     <li><time>午後</time><div class="stop move"><b>福岡機場 → 博多站</b><p>國際線坐巴士直達博多巴士總站約 20 分鐘；國內線坐地鐵 5 分鐘。先到飯店寄行李。</p></div></li>
-    <li><time>15:00</time><div class="stop"><b>JR 博多城・屋頂花園</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=JR+Hakata+City" target="_blank" rel="noopener">地圖 ↗</a><p>12 月站前廣場有聖誕燈飾與聖誕市集（約到 12/25）。</p></div></li>
-    <li><time>16:30</time><div class="stop"><b>櫛田神社</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Kushida+Shrine+Fukuoka" target="_blank" rel="noopener">地圖 ↗</a><p>博多總鎮守，境內展示高大華麗的祇園山笠「飾山笠」。</p></div></li>
-    <li><time>17:30</time><div class="stop"><b>博多運河城</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Canal+City+Hakata" target="_blank" rel="noopener">地圖 ↗</a><p>整點有運河噴水秀，5 樓是拉麵競技場。</p></div></li>
-    <li><time>19:00</time><div class="stop food"><b>中洲屋台街</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Nakasu+Yatai" target="_blank" rel="noopener">地圖 ↗</a><p>河邊路邊攤吃豚骨拉麵、關東煮、烤雞串。多數只收現金，一攤點一兩樣就換下一攤。</p></div></li>
+    <li><time>15:00</time><div class="stop"><b>JR 博多城・屋頂花園</b><a class="map" href="https://www.google.com/maps/dir/?api=1&destination=JR+Hakata+City&travelmode=transit" target="_blank" rel="noopener">導航 ↗</a><p>12 月站前廣場有聖誕燈飾與聖誕市集（約到 12/25）。</p><div class="how"><span>怎麼去</span>博多站直結，從飯店走過去即可。屋頂花園在 AMU PLAZA 9 樓。</div></div></li>
+    <li><time>16:30</time><div class="stop"><b>櫛田神社</b><a class="map" href="https://www.google.com/maps/dir/?api=1&destination=Kushida+Shrine+Fukuoka&travelmode=transit" target="_blank" rel="noopener">導航 ↗</a><p>博多總鎮守，境內展示高大華麗的祇園山笠「飾山笠」。</p><div class="how"><span>怎麼去</span>地鐵空港線博多站 → 祇園站（1 站，約 2 分），步行約 5 分鐘；或從博多站直接走約 15 分鐘。</div></div></li>
+    <li><time>17:30</time><div class="stop"><b>博多運河城</b><a class="map" href="https://www.google.com/maps/dir/?api=1&destination=Canal+City+Hakata&travelmode=transit" target="_blank" rel="noopener">導航 ↗</a><p>整點有運河噴水秀，5 樓是拉麵競技場。</p><div class="how"><span>怎麼去</span>櫛田神社步行約 3 分鐘。</div></div></li>
+    <li><time>19:00</time><div class="stop food"><b>中洲屋台街</b><a class="map" href="https://www.google.com/maps/dir/?api=1&destination=Nakasu+Yatai&travelmode=transit" target="_blank" rel="noopener">導航 ↗</a><p>河邊路邊攤吃豚骨拉麵、關東煮、烤雞串。多數只收現金，一攤點一兩樣就換下一攤。</p><div class="how"><span>怎麼去</span>運河城步行約 10 分鐘，過橋到那珂川河岸；地鐵中洲川端站出來就到。</div></div></li>
   </ol>
   <div class="daytip"><strong>小提醒：</strong>屋台下雨或強風可能不開；中洲人多，天神或長濱一帶的屋台比較好排。</div>
 </article>
@@ -182,13 +193,13 @@ footer{text-align:center;font-size:12px;color:var(--muted);padding-bottom:24px}
       <div class="tags"><span class="tag">散步</span><span class="tag">購物</span><span class="tag hot">夜景</span></div></div>
   </div>
   <ol class="tl">
-    <li><time>09:00</time><div class="stop"><b>大濠公園</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Ohori+Park" target="_blank" rel="noopener">地圖 ↗</a><p>繞湖一圈約 2 km，湖畔星巴克吃早餐。地鐵大濠公園站。</p></div></li>
-    <li><time>10:30</time><div class="stop"><b>福岡城跡・天守台</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Fukuoka+Castle+Ruins" target="_blank" rel="noopener">地圖 ↗</a><p>就在公園旁，登上天守台可以眺望市區。</p></div></li>
-    <li><time>12:00</time><div class="stop food"><b>天神午餐・水炊雞肉鍋</b><p>華味鳥或博多華味鳥天神店，濃白雞湯最後加飯做雜炊。</p></div></li>
-    <li><time>13:30</time><div class="stop"><b>天神購物＋警固神社</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Tenjin+Underground+City" target="_blank" rel="noopener">地圖 ↗</a><p>天神地下街、大丸、岩田屋、PARCO。逛累了到警固神社旁的公園休息。</p></div></li>
+    <li><time>09:00</time><div class="stop"><b>大濠公園</b><a class="map" href="https://www.google.com/maps/dir/?api=1&destination=Ohori+Park&travelmode=transit" target="_blank" rel="noopener">導航 ↗</a><p>繞湖一圈約 2 km，湖畔星巴克吃早餐。地鐵大濠公園站。</p><div class="how"><span>怎麼去</span>地鐵空港線博多站 → 大濠公園站（約 11 分），3 號出口步行 3 分鐘。</div></div></li>
+    <li><time>10:30</time><div class="stop"><b>福岡城跡・天守台</b><a class="map" href="https://www.google.com/maps/dir/?api=1&destination=Fukuoka+Castle+Ruins&travelmode=transit" target="_blank" rel="noopener">導航 ↗</a><p>就在公園旁，登上天守台可以眺望市區。</p><div class="how"><span>怎麼去</span>大濠公園東側步行約 10 分鐘。</div></div></li>
+    <li><time>12:00</time><div class="stop food"><b>天神午餐・水炊雞肉鍋</b><p>華味鳥或博多華味鳥天神店，濃白雞湯最後加飯做雜炊。</p><div class="how"><span>怎麼去</span>地鐵大濠公園站 → 天神站（2 站，約 4 分）。</div></div></li>
+    <li><time>13:30</time><div class="stop"><b>天神購物＋警固神社</b><a class="map" href="https://www.google.com/maps/dir/?api=1&destination=Tenjin+Underground+City&travelmode=transit" target="_blank" rel="noopener">導航 ↗</a><p>天神地下街、大丸、岩田屋、PARCO。逛累了到警固神社旁的公園休息。</p><div class="how"><span>怎麼去</span>天神站直結地下街；警固神社在天神站南邊，步行約 5 分鐘。</div></div></li>
     <li><time>16:30</time><div class="stop move"><b>巴士往百道濱</b><p>天神坐西鐵巴士約 25 分鐘到福岡塔。</p></div></li>
-    <li><time>17:00</time><div class="stop"><b>百道濱海濱公園・福岡塔</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Fukuoka+Tower" target="_blank" rel="noopener">地圖 ↗</a><p>12 月日落約 17:15，先在海灘看夕陽，再上塔看夜景。</p></div></li>
-    <li><time>19:30</time><div class="stop food"><b>晚餐・牛腸鍋（もつ鍋）</b><p>おおやま或やま中，味噌和醬油口味各有擁護者。</p></div></li>
+    <li><time>17:00</time><div class="stop"><b>百道濱海濱公園・福岡塔</b><a class="map" href="https://www.google.com/maps/dir/?api=1&destination=Fukuoka+Tower&travelmode=transit" target="_blank" rel="noopener">導航 ↗</a><p>12 月日落約 17:15，先在海灘看夕陽，再上塔看夜景。</p><div class="how"><span>怎麼去</span>天神巴士站坐西鐵巴士 W1 或 302 號往「福岡塔南口」，約 25 分鐘。</div></div></li>
+    <li><time>19:30</time><div class="stop food"><b>晚餐・牛腸鍋（もつ鍋）</b><p>おおやま或やま中，味噌和醬油口味各有擁護者。</p><div class="how"><span>怎麼去</span>福岡塔南口坐西鐵巴士 W1 或 306 號回博多站，約 30 分鐘。博多站內 KITTE 就有おおやま。</div></div></li>
   </ol>
 </article>
 
@@ -201,12 +212,12 @@ footer{text-align:center;font-size:12px;color:var(--muted);padding-bottom:24px}
   </div>
   <ol class="tl">
     <li><time>08:30</time><div class="stop move"><b>西鐵福岡（天神）站出發</b><p>買「太宰府・柳川觀光套票」，含電車來回與柳川遊船，比分開買划算。</p></div></li>
-    <li><time>09:15</time><div class="stop"><b>太宰府天滿宮</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Dazaifu+Tenmangu" target="_blank" rel="noopener">地圖 ↗</a><p>拜學問之神菅原道真，摸神牛頭求智慧。早上人少好拍。</p></div></li>
-    <li><time>10:30</time><div class="stop food"><b>表參道・梅枝餅＋隈研吾星巴克</b><p>現烤梅枝餅一個約 150 日圓；星巴克是兩千根木條交織的建築。</p></div></li>
+    <li><time>09:15</time><div class="stop"><b>太宰府天滿宮</b><a class="map" href="https://www.google.com/maps/dir/?api=1&destination=Dazaifu+Tenmangu&travelmode=transit" target="_blank" rel="noopener">導航 ↗</a><p>拜學問之神菅原道真，摸神牛頭求智慧。早上人少好拍。</p><div class="how"><span>怎麼去</span>西鐵天神大牟田線 → 二日市站換太宰府線 → 太宰府站，約 30 分鐘；出站沿參道步行 5 分鐘。</div></div></li>
+    <li><time>10:30</time><div class="stop food"><b>表參道・梅枝餅＋隈研吾星巴克</b><p>現烤梅枝餅一個約 150 日圓；星巴克是兩千根木條交織的建築。</p><div class="how"><span>怎麼去</span>就在太宰府站到天滿宮的參道上。</div></div></li>
     <li><time>12:00</time><div class="stop move"><b>太宰府 → 柳川</b><p>西鐵電車經西鐵二日市轉車，約 50 分鐘。</p></div></li>
-    <li><time>13:00</time><div class="stop food"><b>柳川鰻魚蒸籠飯</b><p>元祖本吉屋或若松屋，鰻魚和醬汁飯一起蒸過，冬天吃很暖。</p></div></li>
-    <li><time>14:30</time><div class="stop"><b>柳川川下り遊船</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Yanagawa+River+Cruise" target="_blank" rel="noopener">地圖 ↗</a><p>約 70 分鐘。冬季（約 12 月～2 月）船上有暖桌「こたつ舟」。</p></div></li>
-    <li><time>17:30</time><div class="stop move"><b>回天神</b><p>西鐵特急約 50 分鐘，晚上在天神自由逛。</p></div></li>
+    <li><time>13:00</time><div class="stop"><b>柳川川下り遊船</b><a class="map" href="https://www.google.com/maps/dir/?api=1&destination=Yanagawa+River+Cruise&travelmode=transit" target="_blank" rel="noopener">導航 ↗</a><p>約 70 分鐘。冬季（約 12 月～2 月）船上有暖桌「こたつ舟」。肚子餓可先在車站買點心墊胃。</p><div class="how"><span>怎麼去</span>西鐵柳川站東口出來，乘船處步行約 5 分鐘（套票可直接換船票）。</div></div></li>
+    <li><time>14:20</time><div class="stop food"><b>柳川鰻魚蒸籠飯</b><a class="map" href="https://www.google.com/maps/dir/?api=1&destination=Wakamatsuya+Yanagawa&travelmode=transit" target="_blank" rel="noopener">導航 ↗</a><p>若松屋就在遊船終點旁。鰻魚和醬汁飯一起蒸過，冬天吃很暖。</p><div class="how"><span>怎麼去</span>遊船終點「沖端」下船，步行約 2 分鐘。</div></div></li>
+    <li><time>16:30</time><div class="stop move"><b>回天神</b><p>沖端坐西鐵巴士約 10 分鐘回西鐵柳川站，再坐特急約 50 分鐘回天神。</p></div></li>
   </ol>
 </article>
 
@@ -220,11 +231,11 @@ footer{text-align:center;font-size:12px;color:var(--muted);padding-bottom:24px}
   <ol class="tl">
     <li><time>09:00</time><div class="stop move"><b>地鐵空港線直通 JR 筑肥線 → 筑前前原站</b><p>博多或天神上車不用換車，約 35～40 分鐘。</p></div></li>
     <li><time>10:00</time><div class="stop move"><b>昭和巴士 → 岐志</b><p>前原站北口坐往「岐志」方向的巴士約 25 分鐘。班次約 1 小時 1～2 班，先查好回程時間。</p></div></li>
-    <li><time>10:30</time><div class="stop food"><b>岐志漁港 牡蠣小屋</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Kishi+Fishing+Port+Itoshima+Kaki+Goya" target="_blank" rel="noopener">地圖 ↗</a><p>整籃牡蠣自己烤，也有扇貝、烤飯糰。季節約 11 月～3 月。早點到不用排隊，衣服會沾味道。</p></div></li>
+    <li><time>10:30</time><div class="stop food"><b>岐志漁港 牡蠣小屋</b><a class="map" href="https://www.google.com/maps/dir/?api=1&destination=Kishi+Fishing+Port+Itoshima+Kaki+Goya&travelmode=transit" target="_blank" rel="noopener">導航 ↗</a><p>整籃牡蠣自己烤，也有扇貝、烤飯糰。季節約 11 月～3 月。早點到不用排隊，衣服會沾味道。</p><div class="how"><span>怎麼去</span>在「岐志」站牌下車，步行約 3 分鐘。</div></div></li>
     <li><time>12:30</time><div class="stop move"><b>計程車 → 櫻井二見浦</b><p>約 15 分鐘。2 人以上分攤很划算，也可以請司機等候或叫車回程。</p></div></li>
-    <li><time>13:00</time><div class="stop"><b>櫻井二見浦・夫婦岩＋海景咖啡</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Sakurai+Futamigaura" target="_blank" rel="noopener">地圖 ↗</a><p>海中夫婦岩與白色鳥居。旁邊就有海景咖啡和「天使之翼」鞦韆可以拍照。</p></div></li>
+    <li><time>13:00</time><div class="stop"><b>櫻井二見浦・夫婦岩＋海景咖啡</b><a class="map" href="https://www.google.com/maps/dir/?api=1&destination=Sakurai+Futamigaura&travelmode=transit" target="_blank" rel="noopener">導航 ↗</a><p>海中夫婦岩與白色鳥居。旁邊就有海景咖啡和「天使之翼」鞦韆可以拍照。</p><div class="how"><span>怎麼去</span>從岐志坐計程車約 15 分鐘（上一步）。</div></div></li>
     <li><time>15:30</time><div class="stop move"><b>計程車回筑前前原站 → 博多</b><p>約 20 分鐘到車站，再坐筑肥線直通地鐵回市區。</p></div></li>
-    <li><time>18:00</time><div class="stop food"><b>博多站晚餐・豚骨拉麵</b><p>一蘭總店或 Shin Shin。</p></div></li>
+    <li><time>18:00</time><div class="stop food"><b>博多站晚餐・豚骨拉麵</b><p>一蘭總店或 Shin Shin。</p><div class="how"><span>怎麼去</span>一蘭總店在中洲川端站步行 3 分鐘；Shin Shin 博多站內 DEITOS 就有。</div></div></li>
   </ol>
   <div class="daytip"><strong>不想坐計程車：</strong>可以只去牡蠣小屋，吃完坐巴士回前原，下午回天神逛街。</div>
 </article>
@@ -238,10 +249,10 @@ footer{text-align:center;font-size:12px;color:var(--muted);padding-bottom:24px}
   </div>
   <ol class="tl">
     <li><time>09:00</time><div class="stop move"><b>九州新幹線 博多 → 熊本</b><p>最快約 35 分鐘。熊本站坐市電（路面電車）約 15 分鐘到「熊本城・市役所前」。</p></div></li>
-    <li><time>10:00</time><div class="stop"><b>熊本城</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Kumamoto+Castle" target="_blank" rel="noopener">地圖 ↗</a><p>日本三名城之一，地震後修復的天守閣已重新開放，從高架參觀步道看修復中的石牆。</p></div></li>
-    <li><time>12:00</time><div class="stop food"><b>櫻之馬場 城彩苑</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Sakuranobaba+Johsaien" target="_blank" rel="noopener">地圖 ↗</a><p>城下町風格美食街，吃熊本拉麵（蒜油黑湯）、太平燕或馬肉料理。</p></div></li>
-    <li><time>14:00</time><div class="stop"><b>熊本熊廣場</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Kumamon+Square" target="_blank" rel="noopener">地圖 ↗</a><p>熊本熊的辦公室，有時間表可以看牠本尊出場，周邊商品很齊全。</p></div></li>
-    <li><time>15:30</time><div class="stop"><b>上通・下通商店街</b><p>長長的拱廊商店街，逛藥妝和咖啡廳。</p></div></li>
+    <li><time>10:00</time><div class="stop"><b>熊本城</b><a class="map" href="https://www.google.com/maps/dir/?api=1&destination=Kumamoto+Castle&travelmode=transit" target="_blank" rel="noopener">導航 ↗</a><p>日本三名城之一，地震後修復的天守閣已重新開放，從高架參觀步道看修復中的石牆。</p><div class="how"><span>怎麼去</span>熊本站前坐市電 A 系統往健軍町，在「熊本城・市役所前」下車（約 15 分），步行 10 分鐘到入口。</div></div></li>
+    <li><time>12:00</time><div class="stop food"><b>櫻之馬場 城彩苑</b><a class="map" href="https://www.google.com/maps/dir/?api=1&destination=Sakuranobaba+Johsaien&travelmode=transit" target="_blank" rel="noopener">導航 ↗</a><p>城下町風格美食街，吃熊本拉麵（蒜油黑湯）、太平燕或馬肉料理。</p><div class="how"><span>怎麼去</span>就在熊本城南側出口旁，步行約 5 分鐘。</div></div></li>
+    <li><time>14:00</time><div class="stop"><b>熊本熊廣場</b><a class="map" href="https://www.google.com/maps/dir/?api=1&destination=Kumamon+Square&travelmode=transit" target="_blank" rel="noopener">導航 ↗</a><p>熊本熊的辦公室，有時間表可以看牠本尊出場，周邊商品很齊全。</p><div class="how"><span>怎麼去</span>城彩苑步行約 10 分鐘，或市電「水道町」站下車步行 1 分鐘（鶴屋百貨東館 1 樓）。</div></div></li>
+    <li><time>15:30</time><div class="stop"><b>上通・下通商店街</b><p>長長的拱廊商店街，逛藥妝和咖啡廳。</p><div class="how"><span>怎麼去</span>熊本熊廣場對面就是上通入口，一路往南逛到下通。</div></div></li>
     <li><time>17:30</time><div class="stop move"><b>新幹線回博多</b><p>晚上可以去天神或中洲吃第二攤屋台。</p></div></li>
   </ol>
   <div class="daytip"><strong>小提醒：</strong>熊本熊出場時間每天不同，出發前看一下熊本熊廣場官網的行程表。</div>
@@ -257,11 +268,11 @@ footer{text-align:center;font-size:12px;color:var(--muted);padding-bottom:24px}
   <ol class="tl">
     <li><time>07:30</time><div class="stop move"><b>地鐵空港線直通 JR 筑肥線 → 唐津站</b><p>天神上車不用換車，約 1 小時 20 分。</p></div></li>
     <li><time>09:00</time><div class="stop move"><b>昭和巴士 唐津大手口 → 呼子</b><p>約 30 分鐘，班次約 1 小時 1～2 班。</p></div></li>
-    <li><time>09:30</time><div class="stop"><b>呼子朝市</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Yobuko+Morning+Market" target="_blank" rel="noopener">地圖 ↗</a><p>日本三大朝市之一，約 7:30～12:00，賣魚乾、海鮮和在地蔬果。</p></div></li>
-    <li><time>11:00</time><div class="stop food"><b>呼子活烏賊生魚片</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Kawataro+Yobuko" target="_blank" rel="noopener">地圖 ↗</a><p>河太郎或萬坊，透明的活烏賊做成生魚片，剩下的腳可以炸成天婦羅。</p></div></li>
+    <li><time>09:30</time><div class="stop"><b>呼子朝市</b><a class="map" href="https://www.google.com/maps/dir/?api=1&destination=Yobuko+Morning+Market&travelmode=transit" target="_blank" rel="noopener">導航 ↗</a><p>日本三大朝市之一，約 7:30～12:00，賣魚乾、海鮮和在地蔬果。</p><div class="how"><span>怎麼去</span>巴士在「呼子」站下車，步行約 5 分鐘。</div></div></li>
+    <li><time>11:00</time><div class="stop food"><b>呼子活烏賊生魚片</b><a class="map" href="https://www.google.com/maps/dir/?api=1&destination=Kawataro+Yobuko&travelmode=transit" target="_blank" rel="noopener">導航 ↗</a><p>河太郎或萬坊，透明的活烏賊做成生魚片，剩下的腳可以炸成天婦羅。</p><div class="how"><span>怎麼去</span>朝市步行約 5 分鐘，熱門店建議 11 點前到。</div></div></li>
     <li><time>13:00</time><div class="stop move"><b>巴士回唐津</b></div></li>
-    <li><time>14:00</time><div class="stop"><b>唐津城</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Karatsu+Castle" target="_blank" rel="noopener">地圖 ↗</a><p>建在海邊的城，天守閣上看得到唐津灣和虹之松原。有斜坡電梯可以上去。</p></div></li>
-    <li><time>15:30</time><div class="stop"><b>唐津城下町散步</b><p>舊高取邸、曳山展示場（唐津くんち的巨大花車）。</p></div></li>
+    <li><time>14:00</time><div class="stop"><b>唐津城</b><a class="map" href="https://www.google.com/maps/dir/?api=1&destination=Karatsu+Castle&travelmode=transit" target="_blank" rel="noopener">導航 ↗</a><p>建在海邊的城，天守閣上看得到唐津灣和虹之松原。有斜坡電梯可以上去。</p><div class="how"><span>怎麼去</span>巴士坐回「唐津大手口」，步行約 15 分鐘；城下有斜坡電梯上天守閣。</div></div></li>
+    <li><time>15:30</time><div class="stop"><b>唐津城下町散步</b><p>舊高取邸、曳山展示場（唐津くんち的巨大花車）。</p><div class="how"><span>怎麼去</span>唐津城往唐津神社方向步行約 10 分鐘，曳山展示場在神社旁。</div></div></li>
     <li><time>17:00</time><div class="stop move"><b>筑肥線回天神</b><p>晚餐在天神吃牛腸鍋或水炊。</p></div></li>
   </ol>
   <div class="daytip"><strong>早起提醒：</strong>朝市中午就收了，最晚 8 點前從天神出發。</div>
@@ -276,12 +287,12 @@ footer{text-align:center;font-size:12px;color:var(--muted);padding-bottom:24px}
   </div>
   <ol class="tl">
     <li><time>09:00</time><div class="stop move"><b>新幹線 博多 → 小倉</b><p>約 15 分鐘；坐 JR 在來線約 1 小時，比較便宜。</p></div></li>
-    <li><time>09:30</time><div class="stop"><b>小倉城＋旦過市場</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Kokura+Castle" target="_blank" rel="noopener">地圖 ↗</a><p>小倉城天守閣與日本庭園；旦過市場被稱為北九州的廚房。</p></div></li>
-    <li><time>11:30</time><div class="stop"><b>門司港懷舊區</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Mojiko+Retro" target="_blank" rel="noopener">地圖 ↗</a><p>大正時代的門司港站、舊門司稅關、藍翼吊橋。</p></div></li>
+    <li><time>09:30</time><div class="stop"><b>小倉城＋旦過市場</b><a class="map" href="https://www.google.com/maps/dir/?api=1&destination=Kokura+Castle&travelmode=transit" target="_blank" rel="noopener">導航 ↗</a><p>小倉城天守閣與日本庭園；旦過市場被稱為北九州的廚房。</p><div class="how"><span>怎麼去</span>小倉站南口步行約 15 分鐘到小倉城；旦過市場再步行約 10 分鐘。</div></div></li>
+    <li><time>11:30</time><div class="stop"><b>門司港懷舊區</b><a class="map" href="https://www.google.com/maps/dir/?api=1&destination=Mojiko+Retro&travelmode=transit" target="_blank" rel="noopener">導航 ↗</a><p>大正時代的門司港站、舊門司稅關、藍翼吊橋。</p><div class="how"><span>怎麼去</span>JR 小倉站 → 門司港站（鹿兒島本線，約 15 分），出站就是懷舊區。</div></div></li>
     <li><time>12:30</time><div class="stop move"><b>關門聯絡船 → 下關唐戶</b><p>渡輪 5 分鐘就到本州。</p></div></li>
-    <li><time>12:40</time><div class="stop food"><b>唐戶市場</b><a class="map" href="https://www.google.com/maps/search/?api=1&query=Karato+Market" target="_blank" rel="noopener">地圖 ↗</a><p>河豚壽司、海鮮丼。「活きいき馬關街」攤位只在<b>週五～週日與假日</b>，排 D7 時對一下星期。</p></div></li>
-    <li><time>14:30</time><div class="stop"><b>關門海峽步道</b><p>走海底隧道從本州走回九州，約 780 公尺，中間有縣界線可以拍照。</p></div></li>
-    <li><time>16:30</time><div class="stop food"><b>門司港燒咖哩</b><p>當地名物，吃完看門司港夜景再回博多。</p></div></li>
+    <li><time>12:40</time><div class="stop food"><b>唐戶市場</b><a class="map" href="https://www.google.com/maps/dir/?api=1&destination=Karato+Market&travelmode=transit" target="_blank" rel="noopener">導航 ↗</a><p>河豚壽司、海鮮丼。「活きいき馬關街」攤位只在<b>週五～週日與假日</b>，排 D7 時對一下星期。</p><div class="how"><span>怎麼去</span>渡輪碼頭旁，下船步行 1 分鐘。</div></div></li>
+    <li><time>14:30</time><div class="stop"><b>關門海峽步道</b><p>走海底隧道從本州走回九州，約 780 公尺，中間有縣界線可以拍照。</p><div class="how"><span>怎麼去</span>唐戶坐巴士約 10 分鐘到「御裳川」，搭電梯下到海底步道入口；走到門司側「和布刈」出口，再坐巴士約 10 分鐘回門司港。</div></div></li>
+    <li><time>16:30</time><div class="stop food"><b>門司港燒咖哩</b><p>當地名物，吃完看門司港夜景再回博多。</p><div class="how"><span>怎麼去</span>門司港站周邊步行可到，多家燒咖哩店集中在站前。回程門司港 → 小倉轉新幹線回博多，約 1 小時。</div></div></li>
   </ol>
 </article>
 
@@ -293,8 +304,8 @@ footer{text-align:center;font-size:12px;color:var(--muted);padding-bottom:24px}
       <div class="tags"><span class="tag">伴手禮</span><span class="tag">機場近</span></div></div>
   </div>
   <ol class="tl">
-    <li><time>09:30</time><div class="stop"><b>博多阪急・明太子＋伴手禮</b><p>博多通りもん、明太子、Amaou 草莓甜點（12 月起產季），都可以在博多站一次買齊。</p></div></li>
-    <li><time>11:00</time><div class="stop food"><b>最後一餐・一口煎餃</b><p>博多祇園鐵なべ或博多站內餐廳。</p></div></li>
+    <li><time>09:30</time><div class="stop"><b>博多阪急・明太子＋伴手禮</b><p>博多通りもん、明太子、Amaou 草莓甜點（12 月起產季），都可以在博多站一次買齊。</p><div class="how"><span>怎麼去</span>博多站直結，地下 1 樓是伴手禮區。</div></div></li>
+    <li><time>11:00</time><div class="stop food"><b>最後一餐・一口煎餃</b><p>博多祇園鐵なべ或博多站內餐廳。</p><div class="how"><span>怎麼去</span>地鐵博多站 → 祇園站，步行約 3 分鐘；或從博多站走約 12 分鐘。</div></div></li>
     <li><time>12:30</time><div class="stop move"><b>前往福岡機場</b><p>國際線：博多巴士總站坐直達巴士約 20 分鐘。建議起飛前 2 小時到。</p></div></li>
   </ol>
   <div class="daytip"><strong>注意：</strong>明太子是生鮮品，大多不能帶回台灣，可在當地吃或買常溫的明太子仙貝、明太醬。</div>
